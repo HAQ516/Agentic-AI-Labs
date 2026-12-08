@@ -24,7 +24,7 @@ I started with the basics (what an LLM is, how an agent loops) and ended with de
 
 **Lab 10:** Deep agents, context engineering, subagents, multi-agent patterns, guardrails and evals.
 
-Lab 05 was a graded lab, so it is not included. Labs 01 to 03 only have slides.
+Lab 05 was a graded lab, so it is not included.
 
 ## Running the notebooks
 
